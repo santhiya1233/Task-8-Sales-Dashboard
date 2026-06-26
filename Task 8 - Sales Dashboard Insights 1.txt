@@ -1,0 +1,24 @@
+Task 8 - Sales Dashboard Insights
+
+
+Dataset: Superstore Sales Dataset
+Tool: Power BI
+Date: 26June 2026
+
+Key Insights:
+
+
+1. West region had the highest sales
+   compared to all other regions.
+
+2. Technology category leads with
+   maximum revenue among all categories.
+
+3. Sales peaked during November and
+   December — holiday season effect.
+
+4. Office Supplies has highest order
+   volume but lowest revenue per order.
+
+Submitted by:R Santhiya
+Internship: DataX Labs
